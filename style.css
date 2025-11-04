@@ -1,0 +1,25 @@
+body {
+    color: white;
+    padding: 16px;
+}
+
+li:before {
+  content: '• ';
+  width: 3em;
+}
+
+sp-textfield {
+  width: 100%;
+}
+
+#layers {
+  border: 1px solid #808080;
+  border-radius: 4px;
+  padding: 16px;
+}
+
+#wrapper {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  overflow: auto;
+}
